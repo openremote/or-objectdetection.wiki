@@ -51,7 +51,7 @@ NOTE: At this point you have enough to pull back the entire response of the Obje
 * Value filters: { "path": "$.people", "type": "jsonPath", "returnFirst": true }
 
 **For adding more attributes like (Speed of objects or direction of moving) you can repeat the steps after step 10. One thing to keep in mind is to change the Value filters to the correct name for the "path"**
-* Value filters: { "path": "$.main.**"NAME OF VALUE"**", "type": "jsonPath", "returnFirst": true }
+* Value filters: { "path": "$.**"NAME OF VALUE"**", "type": "jsonPath", "returnFirst": true }
 
 
 
