@@ -6,4 +6,5 @@ The project is structured in two parts:
 ## To install the frontend you can follow these steps:
 1. Pull the last version from the repo (make sure you have installed git), execute the following command to pull the repository:
 `git clone https://github.com/openremote/or-objectdetection.git`
-2. Open the repository in an editor (VS Code).
+2. Open the repository in an editor (VS Code), then open a terminal.
+3. In the editor make sure you are in the correct folder which is: `or-objectdetection/config-fe` you can do it with the command `cd config-fe`
