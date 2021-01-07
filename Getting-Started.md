@@ -3,7 +3,7 @@ The project is structured in two parts:
 * Frontend which is made in React. 
 * Backend which is made in Python with the Flask framework.
 
-## Project Installation:
+## Project Installation
 
 The project works with four docker containers:
 1. Frontend Container
