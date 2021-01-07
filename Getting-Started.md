@@ -1,5 +1,5 @@
 # Overview
-This project is used for video object detection for monitoring traffic. A frontend has been created where the configuration is used for object detection. The backend receives the data from the frontend and then forwards it to the object discovery.
+This project is used for video object detection for monitoring traffic. In the frontend we can configure the detection options what will be sent to the backend. The backend forwards it to the video object detection who does the actual detection.
 
 The project is structured in two parts: 
 * Frontend which is made in React. 
