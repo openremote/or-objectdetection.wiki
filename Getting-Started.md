@@ -12,6 +12,9 @@ The project works with four docker containers:
 4. Object Detection Container
 
 To run these containers you have to execute the following commands:
+
+*Make sure you have the last version of the repository and have installed Docker.
+
 1. In a terminal execute `docker-compose build`
 2. Next execute `docker-compose up`
 3. You are good to go!
