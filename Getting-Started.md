@@ -1,4 +1,6 @@
 # Overview
+This project is used for object detection. A frontend has been created where the configuration is done for object detection. The backend receives the data from the frontend and then forwards it to the object discovery.
+
 The project is structured in two parts: 
 * Frontend which is made in React. 
 * Backend which is made in Python with the Flask framework.
