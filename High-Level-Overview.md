@@ -11,4 +11,6 @@ In this variation, the message queue is only connected to the backend service an
 
 
 # Sequence Diagram
+Below is a Sequence Diagram showing the basic working of all systems for the process of managing and displaying video feeds.
+
 ![image](https://user-images.githubusercontent.com/36260015/104001366-d4657180-519f-11eb-8ab0-f4ab984a9cf1.png)
