@@ -1,7 +1,7 @@
 # Overview
 This project is used for video object detection for monitoring traffic. In the frontend we can configure the detection options what will be sent to the backend. The backend forwards it to the video object detection who does the actual detection.
 
-For a quick high level overview please look at the [High Level Overview](High level overview)
+For a quick high level overview please look at the [High Level Overview](https://github.com/openremote/or-objectdetection/wiki/High-Level-Overview)
 
 ## Project Installation
 
