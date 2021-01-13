@@ -4,10 +4,10 @@ Below is a simple high level overview of all the components that make up the or-
 ![image](https://raw.githubusercontent.com/openremote/or-objectdetection/develop/wiki/drawio/overview/overview.png)
 
 # Front-end
-In this architecture, all services are combined in a single docker container. The great thing about this architecture is that it is easy to use for the end user. The only thing that the user needs to do is deploy the container, and it will automatically set up all necessary parts to run the software. The downside of this architecture is the scalability. Because all services are in a single container, they cannot scale separately. This is not great for very large systems.
+The front-end is a small react application meant as a friendly GUI around the creation of and configuring of video feeds. Besides this the front-end also has a built-in editor for drawing detection lines, these lines are stored in the configuration and passed on to the object detection system. Of course you are also able to view the analysed frames of feeds on the front-end.
 
 # Back-end
-The back-end is responsible for storing all the data about video feeds (name, feed_url, etc), currently we support two types of feeds: youtube live feeds  and IP Cams.
+The back-end is responsible for storing all the data about video feeds (name, feed_url, etc) and communicating with the object detection on behalf of the front-end. It is a simple Flask REST API. The communication between the object detection and the backend is done using rabbitMQ as can be seen in the figure above, for this communication we use [kombu](https://github.com/celery/kombu).
 
 # Object-Detection
 The object detection container is responsible for, you guessed it, the object detection. The current iteration available in develop is a small worker which listens for start/stop signals and starts analysing a feed when a signal is received. This only works when one feed is run at a time. 
