@@ -1,9 +1,7 @@
 # Overview
 This project is used for video object detection for monitoring traffic. In the frontend we can configure the detection options what will be sent to the backend. The backend forwards it to the video object detection who does the actual detection.
 
-The project is structured in two parts: 
-* Frontend which is made in React. 
-* Backend which is made in Python with the Flask framework.
+For a quick high level overview please look at the [High Level Overview](High level overview)
 
 ## Project Installation
 
