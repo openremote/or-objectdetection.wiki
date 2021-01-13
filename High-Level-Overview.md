@@ -12,7 +12,7 @@ The back-end is responsible for storing all the data about video feeds (name, fe
 # Object-Detection
 The object detection container is responsible for, you guessed it, the object detection. The current iteration available in develop is a small worker which listens for start/stop signals and starts analyzing a feed when a signal is received. This only works when one feed is run at a time. 
 
-The video feed is pulled from the URL using a python wrapper around LibVLC, which has support for most common input types, currently we support two types of feeds:
+The video feed is pulled from the URL using a python wrapper around [libVLC](https://www.videolan.org/vlc/libvlc.html), which has support for most common input types, currently we support two types of feeds:
    - YouTube live feeds
    - IP cams
 
