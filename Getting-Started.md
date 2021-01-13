@@ -18,3 +18,5 @@ _**Make sure you have the last version of the repository and have installed Dock
 1. In a terminal execute `docker-compose build`
 2. Next execute `docker-compose up`
 3. You are good to go!
+
+note: the ports of the containers can be found in the docker-compose.yaml, the IP of your docker machine depends on whether or not you use docker desktop, if you do it will most likely be localhost, if you use something like docker toolbox it will most likely be 192.168.99.100
