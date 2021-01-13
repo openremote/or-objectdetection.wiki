@@ -17,3 +17,6 @@ The video feed is pulled from the url using a python wrapper around LibVLC, whic
    - ip cams
 
 We have worked on a proper async threadmanager which can spawn multiple async video feed analysis threads to process multiple feeds at once. However this requires a change to the way rabbitMQ handles messaging, so this is not implemented in the current iteration. However would be a welcome improvement
+
+# RabbitMQ
+RabbitMQ is the message queue we have chosen for cross container async communication, the message queue is responsible for handling the start/stop signals between the back-end and object detection, besides this RabbitMQ also receives analysed frames from the object detection in a queue, this queue can be subscribed to by any consumer of choice. However in the default application the analysed frames queue is consumed by the front end using the STOMP protocol to display live video feeds to the user in the browser.
