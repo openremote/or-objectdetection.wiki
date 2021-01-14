@@ -1,4 +1,4 @@
-#Summary
+# Summary
 Currently there are some parts of the application that could use improving, the ones we are aware of are as follows:
 - RabbitMQ current implementation only supports one feed at a time, consider switching from queues to topics which split into queues based on identifiers.
 - Object detection system is barebones, could be greatly improved with custom models and changes to the analysis code.
