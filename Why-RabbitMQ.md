@@ -8,7 +8,9 @@ Ryzen 7 3700x
 GTX 1080 8gb
 
 # Test
-The complete environment as is was run on my personal computer (all docker containers), after this i started a video detection queue as it would be run within the normal system, and monitored a local RabbitMQ instance to determine whether RabbitMQ would be a limiting factor, or my PC's capabilities would limit the messages send.
+The complete environment as is was run on my personal computer (all docker containers), after this i started a video detection queue as it would be run within the normal system, and monitored a local RabbitMQ instance to determine whether RabbitMQ would be a limiting factor, or my PC's capabilities would limit the messages send. My PC could manage ~20 frames depending on the number of objects within the feed, as can be seen in the chart below, RabbitMQ was not a limiting factor in sending the messages:
 
 
 ![RabbitMQ Chart](https://github.com/openremote/or-objectdetection/blob/develop/wiki/images/RabbitMQ/rabbitmq%20chart.PNG)
+
+This should come as no surprise since RabbitMQ has been [shown](https://tanzu.vmware.com/content/blog/rabbitmq-hits-one-million-messages-per-second-on-google-compute-engine#:~:text=The%20RabbitMQ%20message%20broker%20was,two%20million%20messages%20per%20second)) to be able to handle upwards of 1 million messages per second
