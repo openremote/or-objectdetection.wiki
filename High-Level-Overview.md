@@ -20,6 +20,3 @@ We have worked on a proper asynchronous thread manager which can spawn multiple 
 
 # RabbitMQ
 [RabbitMQ](https://www.rabbitmq.com/) is the message queue we have chosen for cross container asynchronous communication, the message queue is responsible for handling the start/stop signals between the back-end and object detection, besides this RabbitMQ also receives analyzed frames from the object detection in a queue, this queue can be subscribed to by any consumer of choice. However, in the default application the analyzed frames queue is consumed by the front end using the [STOMP Plugin](https://www.rabbitmq.com/stomp.html) to display live video feeds to the user in the browser.
-
-We have chosen for RabbitMQ since it provides an easy to use way of transporting data and frames between containers, while it is not the most robust solution, it is good enough for most hobby projects. 
-Running all containers provides ~20 analysed frames per second, published to RabbitMQ through my personal PC, while running full YOLOv4, this can be further improved by using for example YOLOv4-tiny, since the limiting factor for the published frames was not RabbitMQ, but the power of my PC.
